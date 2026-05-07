@@ -1,0 +1,18 @@
+{
+  "name": "hip4-onboarding",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "A tiny starter frontend and API proxy for Hyperliquid HIP-4 outcome-market onboarding.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "node --check src/worker.js",
+    "test:api": "node scripts/smoke.mjs"
+  },
+  "keywords": ["hyperliquid", "hip-4", "prediction-markets", "outcome-markets", "cloudflare-workers"],
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.25.0"
+  }
+}

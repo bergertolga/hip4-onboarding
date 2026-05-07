@@ -1,0 +1,11 @@
+name = "hip4-onboarding"
+main = "src/worker.js"
+compatibility_date = "2026-05-01"
+workers_dev = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[vars]
+HYPERLIQUID_INFO_URL = "https://api.hyperliquid.xyz/info"
